@@ -90,10 +90,11 @@ export default function About() {
                 <div className="relative">
                   <div className="aspect-[3/4] relative overflow-hidden">
                     <Image
-                      src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=85&fit=crop"
+                      src="https://image.pollinations.ai/prompt/architectural%20detail%20raw%20concrete%20wall%20natural%20wood%20texture%20minimalist%20warm%20light%20abstract%20photography%20editorial%20magazine?width=800&height=1100&seed=202&nologo=true"
                       alt="Architectural detail with natural materials"
                       fill
                       className="object-cover"
+                      unoptimized
                       sizes="(max-width: 1024px) 100vw, 40vw"
                     />
                   </div>

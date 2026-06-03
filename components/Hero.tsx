@@ -116,11 +116,12 @@ export default function Hero() {
               {/* Main image */}
               <div className="absolute inset-0 lg:inset-y-8 lg:right-0 lg:left-8 overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=85&fit=crop"
+                  src="https://image.pollinations.ai/prompt/minimalist%20modern%20luxury%20residential%20architecture%20interior%20white%20walls%20concrete%20floor%20natural%20light%20elegant%20living%20room%20photography%20editorial?width=1200&height=1600&seed=101&nologo=true"
                   alt="Modern architectural interior with clean lines and natural light"
                   fill
                   className="object-cover"
                   priority
+                  unoptimized
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
                 {/* Subtle overlay */}

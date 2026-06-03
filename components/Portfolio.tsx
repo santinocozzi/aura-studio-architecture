@@ -22,7 +22,7 @@ const projects: Project[] = [
     category: "Residential",
     location: "Buenos Aires, AR",
     year: "2024",
-    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&q=85&fit=crop",
+    image: "https://image.pollinations.ai/prompt/luxury%20modern%20residential%20house%20architecture%20exterior%20white%20clean%20lines%20minimalist%20pool%20Buenos%20Aires%20photography%20editorial?width=900&height=700&seed=301&nologo=true",
     span: "col-span-1 row-span-2",
   },
   {
@@ -31,7 +31,7 @@ const projects: Project[] = [
     category: "Commercial",
     location: "São Paulo, BR",
     year: "2024",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=85&fit=crop",
+    image: "https://image.pollinations.ai/prompt/modern%20minimalist%20office%20interior%20open%20plan%20concrete%20glass%20natural%20light%20corporate%20architecture%20photography?width=900&height=500&seed=302&nologo=true",
     span: "col-span-1 row-span-1",
   },
   {
@@ -40,7 +40,7 @@ const projects: Project[] = [
     category: "Residential",
     location: "Mendoza, AR",
     year: "2023",
-    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=900&q=85&fit=crop",
+    image: "https://image.pollinations.ai/prompt/modern%20luxury%20villa%20exterior%20architecture%20mountains%20Andes%20infinity%20pool%20stone%20wood%20minimalist%20photography?width=900&height=500&seed=303&nologo=true",
     span: "col-span-1 row-span-1",
   },
   {
@@ -49,7 +49,7 @@ const projects: Project[] = [
     category: "Cultural",
     location: "Montevideo, UY",
     year: "2023",
-    image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=900&q=85&fit=crop",
+    image: "https://image.pollinations.ai/prompt/minimalist%20art%20gallery%20interior%20white%20walls%20natural%20zenithal%20light%20exhibition%20space%20contemporary%20architecture%20photography?width=1200&height=500&seed=304&nologo=true",
     span: "col-span-2 row-span-1",
   },
   {
@@ -58,7 +58,7 @@ const projects: Project[] = [
     category: "Residential",
     location: "Santiago, CL",
     year: "2022",
-    image: "https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=900&q=85&fit=crop",
+    image: "https://image.pollinations.ai/prompt/scandinavian%20modern%20house%20exterior%20architecture%20dark%20wood%20concrete%20minimalist%20forest%20photography%20editorial?width=900&height=500&seed=305&nologo=true",
     span: "col-span-1 row-span-1",
   },
   {
@@ -67,7 +67,7 @@ const projects: Project[] = [
     category: "Interior",
     location: "Buenos Aires, AR",
     year: "2022",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=85&fit=crop",
+    image: "https://image.pollinations.ai/prompt/elegant%20apartment%20interior%20design%20minimalist%20warm%20tones%20natural%20light%20linen%20wood%20details%20Buenos%20Aires%20photography?width=900&height=500&seed=306&nologo=true",
     span: "col-span-1 row-span-1",
   },
 ]
@@ -91,6 +91,7 @@ function ProjectCard({ project }: { project: Project }) {
           src={project.image}
           alt={project.name}
           fill
+          unoptimized
           className={`object-cover transition-transform duration-700 ease-out ${hovered ? "scale-105" : "scale-100"}`}
           sizes="(max-width: 768px) 100vw, 50vw"
         />
