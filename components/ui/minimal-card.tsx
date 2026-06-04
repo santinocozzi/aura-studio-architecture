@@ -1,5 +1,6 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
+import Image from "next/image"
 
 const MinimalCard = React.forwardRef<
   HTMLDivElement,
@@ -29,10 +30,12 @@ const MinimalCardImage = React.forwardRef<
     className={cn("relative h-[190px] w-full rounded-[20px] mb-4 overflow-hidden", className)}
     {...props}
   >
-    <img
+    <Image
       src={src}
       alt={alt}
-      className="rounded-[16px] object-cover absolute h-full w-full inset-0"
+      fill
+      unoptimized
+      className="rounded-[16px] object-cover"
     />
   </div>
 ))

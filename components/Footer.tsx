@@ -1,6 +1,5 @@
 "use client"
 
-import { motion } from "motion/react"
 import { Share2, Link2, ArrowUpRight } from "lucide-react"
 
 const handleScroll = (href: string) => {
@@ -101,12 +100,31 @@ export default function Footer() {
             <p className="text-[10px] tracking-[0.25em] uppercase text-stone-600 font-medium mb-5">
               Studio
             </p>
-            <div className="flex flex-col gap-2">
-              {["About Us", "Awards", "Process", "Careers", "Press"].map((item) => (
-                <span key={item} className="text-[13px] text-stone-400 font-light cursor-default hover:text-white transition-colors duration-300">
-                  {item}
-                </span>
-              ))}
+            <div className="flex flex-col gap-2 items-start">
+              {["About Us", "Awards", "Process", "Careers", "Press"].map((item) => {
+                const handleFooterLinkClick = (linkItem: string) => {
+                  let id = "";
+                  if (linkItem === "About Us") id = "#services";
+                  else if (linkItem === "Awards") id = "#recognition";
+                  else if (linkItem === "Process") id = "#process";
+                  else if (linkItem === "Careers") id = "#contact";
+                  else if (linkItem === "Press") id = "#recognition";
+                  
+                  if (id) {
+                    const target = document.querySelector(id);
+                    if (target) target.scrollIntoView({ behavior: "smooth" });
+                  }
+                };
+                return (
+                  <button
+                    key={item}
+                    onClick={() => handleFooterLinkClick(item)}
+                    className="text-left text-[13px] text-stone-400 hover:text-white transition-colors duration-300 font-light"
+                  >
+                    {item}
+                  </button>
+                );
+              })}
             </div>
           </div>
 

@@ -188,7 +188,7 @@ export default function Contact() {
                 icon={MessageCircle}
                 label="WhatsApp"
                 value="Message us directly for a faster response"
-                href="https://wa.me/5491148327900?text=Hi%2C%20I%20would%20like%20to%20discuss%20an%20architectural%20project%20with%20Aura%20Studio."
+                href="https://wa.me/5491155550100?text=Hi%2C%20I%20would%20like%20to%20discuss%20an%20architectural%20project%20with%20Aura%20Studio."
               />
             </div>
 
@@ -214,7 +214,7 @@ export default function Contact() {
             {/* WhatsApp button */}
             <div className="mt-10">
               <a
-                href="https://wa.me/5491148327900?text=Hi%2C%20I%20would%20like%20to%20discuss%20an%20architectural%20project%20with%20Aura%20Studio."
+                href="https://wa.me/5491155550100?text=Hi%2C%20I%20would%20like%20to%20discuss%20an%20architectural%20project%20with%20Aura%20Studio."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-[#25D366] text-white px-6 py-3.5 text-[12px] tracking-[0.12em] uppercase font-medium hover:bg-[#20b858] transition-colors duration-300"

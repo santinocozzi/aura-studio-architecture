@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import CursorFollower from "@/components/CursorFollower";
 
 export const metadata: Metadata = {
   title: "Aura Studio | Minimalist Architecture & Interior Design",
@@ -36,6 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col overflow-x-hidden bg-stone-50 text-stone-900">
+        <CursorFollower />
         {children}
       </body>
     </html>

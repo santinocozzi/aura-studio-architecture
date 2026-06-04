@@ -29,8 +29,6 @@ function AnimatedSection({ children, delay = 0 }: { children: React.ReactNode; d
 }
 
 export default function About() {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
 
   return (
     <>
@@ -90,7 +88,7 @@ export default function About() {
                 <div className="relative">
                   <div className="aspect-[3/4] relative overflow-hidden">
                     <Image
-                      src="https://image.pollinations.ai/prompt/architectural%20detail%20raw%20concrete%20wall%20natural%20wood%20texture%20minimalist%20warm%20light%20abstract%20photography%20editorial%20magazine?width=800&height=1100&seed=202&nologo=true"
+                      src="/images/about.png"
                       alt="Architectural detail with natural materials"
                       fill
                       className="object-cover"
@@ -158,6 +156,64 @@ export default function About() {
                 </div>
               </AnimatedSection>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Process Section */}
+      <section id="process" className="py-32 bg-white border-t border-stone-100">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12">
+          <div className="mb-20">
+            <p className="text-[11px] tracking-[0.3em] uppercase text-stone-400 mb-6 font-medium">
+              Our Methodology
+            </p>
+            <h2 className="font-serif text-3xl lg:text-4xl text-stone-900 leading-[1.15] tracking-[-0.01em]">
+              A path of precision, from<br />concept to hand-over.
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              {
+                step: "01",
+                title: "Context & Analysis",
+                desc: "We begin by analyzing the site's unique characteristics—understanding wind patterns, seasonal sunlight angles, views, and local building histories. This site analysis informs the initial placement and orientation of the project."
+              },
+              {
+                step: "02",
+                title: "Spatial Volumetrics",
+                desc: "Using physical modeling and digital studies, we experiment with architectural massing. We focus on how shadows fall, how air moves through spaces, and how different room arrangements interact dynamically with the landscape."
+              },
+              {
+                step: "03",
+                title: "Materiality & Detail",
+                desc: "We believe in structural clarity and material honesty. We define the concrete mixtures, selection of local timber species, and custom steel details early, ensuring every joint, corner, and texture contributes to the visual narrative."
+              },
+              {
+                step: "04",
+                title: "Craft & Construction",
+                desc: "We work directly with master carpenters, stone masons, and structural engineers. Our architects supervise the construction process directly, ensuring that the precision of the paper plan is fully realized in physical form."
+              }
+            ].map((item, idx) => (
+              <motion.div
+                key={item.step}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{ duration: 0.8, delay: idx * 0.12, ease: [0.22, 1, 0.36, 1] }}
+                className="group relative border-l border-stone-200 pl-6 py-4 hover:border-stone-900 transition-colors duration-500"
+              >
+                <div className="text-[11px] tracking-[0.2em] font-serif text-stone-400 group-hover:text-stone-900 transition-colors duration-500 mb-6">
+                  {item.step}
+                </div>
+                <h3 className="font-medium text-[16px] text-stone-900 mb-3 tracking-tight">
+                  {item.title}
+                </h3>
+                <p className="text-stone-500 text-[13px] leading-relaxed font-light">
+                  {item.desc}
+                </p>
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>
